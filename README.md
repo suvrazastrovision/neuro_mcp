@@ -12,7 +12,7 @@ An [MCP](https://modelcontextprotocol.io) server for screening proteins as **CSF
 
 Built for researchers and AI assistants triaging biomarker candidates in Alzheimer's, Parkinson's, ALS, MS, FTD, TBI and Huntington's disease.
 
-Read the [technical report](docs/neuro_mcp_technical_report.pdf) here.
+Read the technical report [here](docs/neuro_mcp_technical_report.pdf).
 
 > Research evidence summary only; not for diagnosis or clinical decisions.
 
