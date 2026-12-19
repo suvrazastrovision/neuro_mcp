@@ -1,5 +1,11 @@
 # neuro_mcp
 
+[![tests](https://github.com/suvrazastrovision/neuro_mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/suvrazastrovision/neuro_mcp/actions/workflows/tests.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![MCP](https://img.shields.io/badge/MCP-server-6E56CF)](https://modelcontextprotocol.io)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+[![Eval AUROC 1.0](https://img.shields.io/badge/eval%20AUROC-1.0-2EA44F)](evals/results.md)
+
 An [MCP](https://modelcontextprotocol.io) server for screening proteins as **CSF or blood biomarkers of neurological disease**. Give it a gene or protein name (e.g. `GFAP`, `tau`, `neurofilament light`). It queries six public databases for brain expression, blood/CSF detectability, disease associations, papers and clinical trials. It returns structured JSON and a 0–100 score in which every number has a reason and a source link.
 
 Built for researchers and AI assistants triaging biomarker candidates in Alzheimer's, Parkinson's, ALS, MS, FTD, TBI and Huntington's disease.
@@ -112,10 +118,11 @@ Responses are cached for 7 days.
 - **Name matching** in PubMed and ClinicalTrials.gov can miss papers or catch unrelated ones.
 - **MS and TBI** use the closest Open Targets terms ([`config.py`](config.py)).
 
-## Develop
+## Tests
 
 ```powershell
-.\.venv\Scripts\ruff.exe check .
-.\.venv\Scripts\python.exe -m pytest           # mocked
-.\.venv\Scripts\python.exe -m pytest -m live   # real APIs
+.\.venv\Scripts\ruff.exe check .                  # lint
+.\.venv\Scripts\python.exe -m pytest              # unit tests (mocked, no network; runs in CI)
+.\.venv\Scripts\python.exe -m pytest -m live      # live tests against the real APIs (slow)
+.\.venv\Scripts\python.exe evals\run_eval.py      # benchmark eval, writes evals/results.md
 ```
