@@ -6,7 +6,7 @@
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 [![Eval AUROC 1.0](https://img.shields.io/badge/eval%20AUROC-1.0-2EA44F)](evals/results.md)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25417740.svg)](https://doi.org/10.5281/zenodo.25417740)
-[![Paper: technical report](https://img.shields.io/badge/paper-technical%20report%20%28PDF%29-B31B1B?logo=adobeacrobatreader&logoColor=white)](docs/neuro_mcp_technical_report.pdf)
+[![Paper (PDF)](https://img.shields.io/badge/paper-PDF-B31B1B?logo=adobeacrobatreader&logoColor=white)](docs/neuro_mcp_technical_report.pdf)
 
 An [MCP](https://modelcontextprotocol.io) server for screening proteins as **CSF or blood biomarkers of neurological disease**. Give it a gene or protein name (e.g. `GFAP`, `tau`, `neurofilament light`). It queries six public databases for brain expression, blood/CSF detectability, disease associations, papers and clinical trials. It returns structured JSON and a 0–100 score in which every number has a reason and a source link.
 
