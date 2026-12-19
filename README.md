@@ -15,24 +15,14 @@ Built for researchers and AI assistants triaging biomarker candidates in Alzheim
 ## How it works
 
 ```mermaid
-flowchart TB
-    U["<b>AI assistant</b><br/>Claude Desktop · VS Code · MCP Inspector"]
-    S["<b>server.py</b><br/>6 MCP tools, e.g. biomarker_profile('GFAP')"]
-
-    subgraph SRC ["sources/ · 6 public databases, queried in parallel, cached 7 days"]
-        direction LR
-        A["<b>UniProt</b><br/>identity<br/>secretion"]
-        B["<b>Human Protein Atlas</b><br/>brain expression<br/>blood level"]
-        C["<b>PRIDE</b><br/>CSF<br/>proteomics"]
-        D["<b>Open Targets</b><br/>disease<br/>links"]
-        E["<b>PubMed · ClinicalTrials.gov</b><br/>papers<br/>trials"]
-    end
-
-    SC["<b>scoring.py</b><br/>brain 30% · fluid 25% · disease 25% · literature 20%"]
-    O["<b>Result returned to the assistant</b><br/>JSON · 0–100 score · reasons · source URLs · limitations"]
-
-    U -- "MCP over stdio" --> S --> SRC --> SC --> O
+flowchart LR
+    U["AI assistant"] -- MCP --> S["server.py<br/>6 tools"]
+    S --> D["sources/<br/>6 databases"]
+    D --> SC["scoring.py<br/>0–100 score"]
+    SC --> O["JSON result<br/>+ source URLs"]
 ```
+
+Databases: UniProt · Human Protein Atlas · PRIDE · Open Targets · PubMed · ClinicalTrials.gov (queried in parallel, cached 7 days).
 
 | Path | Role |
 |---|---|
