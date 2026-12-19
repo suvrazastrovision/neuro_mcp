@@ -12,6 +12,37 @@ Built for researchers and AI assistants triaging biomarker candidates in Alzheim
 
 > Research evidence summary only; not for diagnosis or clinical decisions.
 
+## How it works
+
+```mermaid
+flowchart TB
+    U["<b>AI assistant</b><br/>Claude Desktop · VS Code · MCP Inspector"]
+    S["<b>server.py</b><br/>6 MCP tools, e.g. biomarker_profile('GFAP')"]
+
+    subgraph SRC ["sources/ · 6 public databases, queried in parallel, cached 7 days"]
+        direction LR
+        A["<b>UniProt</b><br/>identity<br/>secretion"]
+        B["<b>Human Protein Atlas</b><br/>brain expression<br/>blood level"]
+        C["<b>PRIDE</b><br/>CSF<br/>proteomics"]
+        D["<b>Open Targets</b><br/>disease<br/>links"]
+        E["<b>PubMed · ClinicalTrials.gov</b><br/>papers<br/>trials"]
+    end
+
+    SC["<b>scoring.py</b><br/>brain 30% · fluid 25% · disease 25% · literature 20%"]
+    O["<b>Result returned to the assistant</b><br/>JSON · 0–100 score · reasons · source URLs · limitations"]
+
+    U -- "MCP over stdio" --> S --> SRC --> SC --> O
+```
+
+| Path | Role |
+|---|---|
+| [`server.py`](server.py) | MCP server and the 6 tools |
+| [`sources/`](sources) | One client per database |
+| [`scoring.py`](scoring.py) | Biomarker score from the evidence |
+| [`config.py`](config.py) | Diseases, weights, API URLs |
+| [`evals/`](evals) | Benchmark of known biomarkers vs controls |
+| [`tests/`](tests) | Unit tests (mocked) and live tests |
+
 ## Setup
 
 ```powershell
