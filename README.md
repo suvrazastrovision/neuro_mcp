@@ -153,3 +153,10 @@ Responses are cached on disk for 7 days.
 .\.venv\Scripts\python.exe -m pytest -m live      # live tests against the real APIs (slow)
 .\.venv\Scripts\python.exe evals\run_eval.py      # benchmark eval, writes evals/results.md
 ```
+
+## Contribution
+
+- **Concept, scientific direction and design:** [Suvra Nath](https://github.com/suvrazastrovision), who conceived the project, defined the biomarker evaluation framework, and directed its design and validation.
+- **Software development support:** [Claude Code](https://claude.com/claude-code) (Anthropic), used as an AI coding assistant for implementation, testing and documentation under the author's direction.
+
+© 2026 Suvra Nath. Released under the [GPL-3.0 license](LICENSE).
