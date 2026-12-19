@@ -1,0 +1,551 @@
+{
+  "summary": {
+    "neuro_mcp": {
+      "auroc": 1.0,
+      "accuracy_at_40": 0.95,
+      "mean_biomarker": 71.5,
+      "mean_control": 21.7
+    },
+    "pubmed_count_baseline": {
+      "auroc": 0.61,
+      "best_threshold_accuracy": 0.65
+    },
+    "evidence": {
+      "profiles_fully_sourced": 20,
+      "profiles": 20,
+      "mean_coverage": 0.99,
+      "pride_unavailable": 14,
+      "mean_seconds": 15.3
+    }
+  },
+  "rows": [
+    {
+      "gene": "NEFL",
+      "group": "biomarker",
+      "score": 75.8,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 28.5,
+        "fluid_detectability": 23.75,
+        "disease_association": 3.53,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Group enriched' with brain among elevated tissues (brain, retina). Strong cell-type signal: Other brain neurons (116.8 nCPM).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.95, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.141 (Parkinson's disease).",
+        "literature_trials": "3745 PubMed articles, 528 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 88,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.9
+    },
+    {
+      "gene": "GFAP",
+      "group": "biomarker",
+      "score": 78.1,
+      "label": "strong candidate",
+      "confidence": "high",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 30.0,
+        "fluid_detectability": 25.0,
+        "disease_association": 3.1,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched' with brain among elevated tissues (brain). Strong cell-type signal: Astrocytes (800.6 nCPM).",
+        "fluid_detectability": "blood: yes; CSF: yes; weighted by brain specificity 1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.124 (Alzheimer's disease).",
+        "literature_trials": "2653 PubMed articles, 326 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 2653,
+      "all_sections_sourced": true,
+      "source_url_count": 31,
+      "unavailable_sources": [],
+      "seconds": 0.9
+    },
+    {
+      "gene": "MAPT",
+      "group": "biomarker",
+      "score": 78.2,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 21.0,
+        "fluid_detectability": 17.5,
+        "disease_association": 19.71,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enhanced' with brain among elevated tissues (brain, skeletal muscle).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.7, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.788 (frontotemporal dementia).",
+        "literature_trials": "8099 PubMed articles, 198 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 158,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.9
+    },
+    {
+      "gene": "SNCA",
+      "group": "biomarker",
+      "score": 80.1,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 25.5,
+        "fluid_detectability": 21.25,
+        "disease_association": 18.95,
+        "literature_trials": 14.4
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Group enriched' with brain among elevated tissues (bone marrow, brain).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.85, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.758 (Parkinson's disease).",
+        "literature_trials": "62 PubMed articles, 129 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 60,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.0
+    },
+    {
+      "gene": "UCHL1",
+      "group": "biomarker",
+      "score": 73.9,
+      "label": "strong candidate",
+      "confidence": "high",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 28.5,
+        "fluid_detectability": 23.75,
+        "disease_association": 3.13,
+        "literature_trials": 18.53
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Group enriched' with brain among elevated tissues (brain, pituitary gland). Strong cell-type signal: Other brain neurons (435.6 nCPM).",
+        "fluid_detectability": "blood: yes; CSF: yes; weighted by brain specificity 0.95, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.125 (Parkinson's disease).",
+        "literature_trials": "484 PubMed articles, 31 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 462,
+      "all_sections_sourced": true,
+      "source_url_count": 33,
+      "unavailable_sources": [],
+      "seconds": 5.5
+    },
+    {
+      "gene": "S100B",
+      "group": "biomarker",
+      "score": 77.9,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 30.0,
+        "fluid_detectability": 25.0,
+        "disease_association": 2.88,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched' with brain among elevated tissues (brain). Strong cell-type signal: Oligodendrocytes (524.4 nCPM).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.115 (Alzheimer's disease).",
+        "literature_trials": "1454 PubMed articles, 66 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 1410,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.0
+    },
+    {
+      "gene": "NRGN",
+      "group": "biomarker",
+      "score": 71.8,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 30.0,
+        "fluid_detectability": 25.0,
+        "disease_association": 2.99,
+        "literature_trials": 13.8
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched' with brain among elevated tissues (brain). Strong cell-type signal: Brain excitatory neurons (192.2 nCPM).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.120 (Alzheimer's disease).",
+        "literature_trials": "46 PubMed articles, 42 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 43,
+      "all_sections_sourced": true,
+      "source_url_count": 30,
+      "unavailable_sources": [],
+      "seconds": 0.0
+    },
+    {
+      "gene": "CHI3L1",
+      "group": "biomarker",
+      "score": 28.5,
+      "label": "weak/limited evidence",
+      "confidence": "high",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 3.01,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Low tissue specificity'; brain is not an elevated tissue (elevated: none).",
+        "fluid_detectability": "blood: yes; CSF: yes; weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.120 (Alzheimer's disease).",
+        "literature_trials": "1246 PubMed articles, 19 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 378,
+      "all_sections_sourced": true,
+      "source_url_count": 32,
+      "unavailable_sources": [],
+      "seconds": 0.0
+    },
+    {
+      "gene": "TREM2",
+      "group": "biomarker",
+      "score": 74.7,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 0.75,
+      "components": {
+        "brain_specificity": 24.0,
+        "fluid_detectability": null,
+        "disease_association": 14.69,
+        "literature_trials": 17.37
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enhanced' with brain among elevated tissues (brain, choroid plexus). Strong cell-type signal: Microglia (108 nCPM).",
+        "fluid_detectability": "Detectability unknown in both blood and CSF.",
+        "disease_association": "Max Open Targets association 0.588 (Alzheimer's disease).",
+        "literature_trials": "272 PubMed articles, 21 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 271,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.0
+    },
+    {
+      "gene": "SNAP25",
+      "group": "biomarker",
+      "score": 76.0,
+      "label": "strong candidate",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 30.0,
+        "fluid_detectability": 25.0,
+        "disease_association": 3.47,
+        "literature_trials": 17.53
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched' with brain among elevated tissues (brain). Strong cell-type signal: Brain excitatory neurons (1219.6 nCPM).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.139 (Parkinson's disease).",
+        "literature_trials": "295 PubMed articles, 13 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 156,
+      "all_sections_sourced": true,
+      "source_url_count": 28,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.0
+    },
+    {
+      "gene": "ALB",
+      "group": "control",
+      "score": 28.4,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 2.9,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: liver).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.116 (Alzheimer's disease).",
+        "literature_trials": "1117 PubMed articles, 649 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 1117,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.0
+    },
+    {
+      "gene": "HBB",
+      "group": "control",
+      "score": 17.4,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 1.31,
+        "literature_trials": 10.56
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: bone marrow).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.052 (Alzheimer's disease).",
+        "literature_trials": "135 PubMed articles, 1 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 53,
+      "all_sections_sourced": true,
+      "source_url_count": 18,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.2
+    },
+    {
+      "gene": "INS",
+      "group": "control",
+      "score": 25.7,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 3.01,
+        "literature_trials": 17.17
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: pancreas).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.120 (Alzheimer's disease).",
+        "literature_trials": "247 PubMed articles, 279 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 247,
+      "all_sections_sourced": true,
+      "source_url_count": 30,
+      "unavailable_sources": [],
+      "seconds": 6.5
+    },
+    {
+      "gene": "AMY2A",
+      "group": "control",
+      "score": 9.8,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 1.06,
+        "literature_trials": 3.26
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: pancreas).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.043 (Alzheimer's disease).",
+        "literature_trials": "4 PubMed articles, 0 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 4,
+      "all_sections_sourced": true,
+      "source_url_count": 13,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.6
+    },
+    {
+      "gene": "CKM",
+      "group": "control",
+      "score": 22.1,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 6.13,
+        "literature_trials": 10.43
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Group enriched'; brain is not an elevated tissue (elevated: skeletal muscle, tongue).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.245 (Alzheimer's disease).",
+        "literature_trials": "127 PubMed articles, 1 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 90,
+      "all_sections_sourced": true,
+      "source_url_count": 20,
+      "unavailable_sources": [],
+      "seconds": 8.1
+    },
+    {
+      "gene": "FGA",
+      "group": "control",
+      "score": 25.3,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 4.72,
+        "literature_trials": 15.12
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: liver).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.189 (Alzheimer's disease).",
+        "literature_trials": "89 PubMed articles, 35 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 89,
+      "all_sections_sourced": true,
+      "source_url_count": 26,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.8
+    },
+    {
+      "gene": "APOA1",
+      "group": "control",
+      "score": 27.2,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 2.89,
+        "literature_trials": 18.8
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: liver).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.116 (Alzheimer's disease).",
+        "literature_trials": "1122 PubMed articles, 8 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 542,
+      "all_sections_sourced": true,
+      "source_url_count": 27,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 21.0
+    },
+    {
+      "gene": "HP",
+      "group": "control",
+      "score": 28.3,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 2.84,
+        "literature_trials": 20.0
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: liver).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.113 (Alzheimer's disease).",
+        "literature_trials": "1395 PubMed articles, 85 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 1064,
+      "all_sections_sourced": true,
+      "source_url_count": 29,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.1
+    },
+    {
+      "gene": "PRSS1",
+      "group": "control",
+      "score": 12.7,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 0.27,
+        "literature_trials": 6.89
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: pancreas).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.011 (Parkinson's disease).",
+        "literature_trials": "29 PubMed articles, 0 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 13,
+      "all_sections_sourced": true,
+      "source_url_count": 15,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.0
+    },
+    {
+      "gene": "SERPINA1",
+      "group": "control",
+      "score": 20.5,
+      "label": "weak/limited evidence",
+      "confidence": "medium",
+      "coverage": 1.0,
+      "components": {
+        "brain_specificity": 3.0,
+        "fluid_detectability": 2.5,
+        "disease_association": 2.12,
+        "literature_trials": 12.93
+      },
+      "reasons": {
+        "brain_specificity": "HPA: 'Tissue enriched'; brain is not an elevated tissue (elevated: liver).",
+        "fluid_detectability": "blood: yes; CSF: unknown (scored on blood only); weighted by brain specificity 0.1, since a brain-disease fluid marker must come from the brain.",
+        "disease_association": "Max Open Targets association 0.085 (Parkinson's disease).",
+        "literature_trials": "326 PubMed articles, 2 ClinicalTrials.gov studies."
+      },
+      "baseline_pubmed_count": 103,
+      "all_sections_sourced": true,
+      "source_url_count": 20,
+      "unavailable_sources": [
+        "PRIDE"
+      ],
+      "seconds": 20.1
+    }
+  ]
+}
