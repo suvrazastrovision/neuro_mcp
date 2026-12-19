@@ -107,9 +107,14 @@ The one miss is CHI3L1 (YKL-40, 28.5), which HPA does not class as brain-specifi
 
 ## Sources
 
-[UniProt](https://www.uniprot.org) (CC BY 4.0) · [Human Protein Atlas](https://www.proteinatlas.org) (CC BY-SA 3.0) · [Open Targets](https://platform.opentargets.org) (CC0) · [PRIDE](https://www.ebi.ac.uk/pride) · [PubMed](https://pubmed.ncbi.nlm.nih.gov) · [ClinicalTrials.gov](https://clinicaltrials.gov)
+- **[UniProt](https://www.uniprot.org)**: protein identity, synonyms, subcellular location, secretion · CC BY 4.0 · [`sources/uniprot.py`](sources/uniprot.py)
+- **[Human Protein Atlas](https://www.proteinatlas.org)**: brain expression, cell types, blood concentration · CC BY-SA 3.0 · [`sources/hpa.py`](sources/hpa.py)
+- **[Open Targets](https://platform.opentargets.org)**: gene–disease association scores · CC0 · [`sources/opentargets.py`](sources/opentargets.py)
+- **[PRIDE](https://www.ebi.ac.uk/pride)**: human CSF proteomics projects · EMBL-EBI terms · [`sources/pride.py`](sources/pride.py)
+- **[PubMed](https://pubmed.ncbi.nlm.nih.gov)**: biomarker literature count and recent papers · NLM terms · [`sources/pubmed.py`](sources/pubmed.py)
+- **[ClinicalTrials.gov](https://clinicaltrials.gov)**: trials in in-scope diseases · public domain · [`sources/trials.py`](sources/trials.py)
 
-Responses are cached for 7 days.
+Responses are cached on disk for 7 days.
 
 ## Limitations
 
