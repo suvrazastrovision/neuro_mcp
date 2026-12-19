@@ -1,6 +1,8 @@
 # neuro_mcp
 
-[MCP](https://modelcontextprotocol.io) server that scores a human protein (e.g. GFAP, NEFL, MAPT) as a candidate **CSF/blood biomarker** for neurological diseases. Every claim links to its source.
+An [MCP](https://modelcontextprotocol.io) server for screening proteins as **CSF or blood biomarkers of neurological disease**. Give it a gene or protein name (e.g. `GFAP`, `tau`, `neurofilament light`). It queries six public databases for brain expression, blood/CSF detectability, disease associations, papers and clinical trials. It returns structured JSON and a 0–100 score in which every number has a reason and a source link.
+
+Built for researchers and AI assistants triaging biomarker candidates in Alzheimer's, Parkinson's, ALS, MS, FTD, TBI and Huntington's disease.
 
 > Research evidence summary only; not for diagnosis or clinical decisions.
 
@@ -38,6 +40,41 @@ Optional: `NCBI_API_KEY` raises the [PubMed rate limit](https://www.ncbi.nlm.nih
 
 Diseases: Alzheimer's, Parkinson's, ALS, multiple sclerosis, frontotemporal dementia, traumatic brain injury, Huntington's ([`config.py`](config.py)).
 
+## Example
+
+Ask your assistant *"Is GFAP a good blood biomarker for Alzheimer's disease?"* It calls `biomarker_profile("GFAP", "Alzheimer's disease")`, which returns this live output from 2026-12-19:
+
+```
+## GFAP (Glial fibrillary acidic protein), UniProt P14136
+Score 77.9/100: strong candidate (confidence high, data coverage 100%)
+
+- brain_specificity (30%): 30.0. HPA: 'Tissue enriched' with brain among elevated
+  tissues (brain). Strong cell-type signal: Astrocytes (800.6 nCPM).
+- fluid_detectability (25%): 25.0. blood: yes; CSF: yes.
+- disease_association (25%): 3.1. Max Open Targets association 0.124 (Alzheimer's disease).
+- literature_trials (20%): 19.83. 921 PubMed articles, 138 ClinicalTrials.gov studies.
+```
+
+Each claim in the JSON carries its source (trimmed; the full response has 31 source URLs):
+
+```json
+{
+  "fluid_detectability": {
+    "detectable_in_blood": "yes",
+    "plasma_measurements": [{"method": "mass spectrometry", "value": 67000000.0, "unit": "pg/L",
+      "source_url": "https://www.proteinatlas.org/ENSG00000131095-GFAP/blood"}]
+  },
+  "evidence": {
+    "literature": {"count": 921, "top_recent": [{"pmid": "42668129", "year": 2027,
+      "title": "Analytical validation and clinical performance of a chemiluminescence immunoassay panel for plasma biomarkers in Alzheimer's disease ...",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42668129/"}]},
+    "trials": {"count": 138, "trials": [{"nct_id": "NCT06304883", "status": "TERMINATED",
+      "phases": ["PHASE3"], "source_url": "https://clinicaltrials.gov/study/NCT06304883"}]}
+  },
+  "disclaimer": "Research evidence summary only; not for diagnosis or clinical decisions."
+}
+```
+
 ## Score
 
 | Component | Weight | Based on |
@@ -49,7 +86,18 @@ Diseases: Alzheimer's, Parkinson's, ALS, multiple sclerosis, frontotemporal deme
 
 Labels: ≥ 60 strong · ≥ 40 possible · else weak. Missing data lowers confidence; it is never counted as zero. Details: [`scoring.py`](scoring.py).
 
-Live check (`pytest -m live`): NEFL 75.8, GFAP 78.1, MAPT 78.2, ALB 28.4, HBB 17.4.
+## Evals
+
+Benchmark of [10 established neuro fluid biomarkers and 10 non-neural controls](evals/benchmark.json), fixed before the first run:
+
+| Method | AUROC | Accuracy |
+|---|---|---|
+| **neuro_mcp score** (cut-off 40) | **1.0** | **95%** |
+| PubMed count only (best cut-off) | 0.61 | 65% |
+
+Mean score: biomarkers 71.5, controls 21.7. All 20 profiles were fully sourced. Counting papers alone can't separate the groups, because albumin and haptoglobin are as heavily published as GFAP. Combining brain origin with fluid evidence does separate them.
+
+The one miss is CHI3L1 (YKL-40, 28.5), which HPA does not class as brain-specific. The margin over the top control (ALB, 28.4) is thin. Per-gene results: [`evals/results.md`](evals/results.md). Re-run: `python evals/run_eval.py`.
 
 ## Sources
 

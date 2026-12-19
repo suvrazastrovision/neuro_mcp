@@ -1,0 +1,27 @@
+{
+  "description": "Fixed before the first run. Positives: established CSF/blood biomarkers of neurological disease, each with a PubMed review found by live search. Controls: abundant blood or organ-specific proteins with no neural origin.",
+  "biomarkers": [
+    {"gene": "NEFL", "why": "Neurofilament light: axonal injury marker in CSF and blood", "review": "https://pubmed.ncbi.nlm.nih.gov/34838239/"},
+    {"gene": "GFAP", "why": "Astrocyte marker; plasma GFAP in Alzheimer's disease and TBI", "review": "https://pubmed.ncbi.nlm.nih.gov/34838239/"},
+    {"gene": "MAPT", "why": "Tau (total and phosphorylated) in CSF and plasma, Alzheimer's disease", "review": "https://pubmed.ncbi.nlm.nih.gov/38986861/"},
+    {"gene": "SNCA", "why": "Alpha-synuclein in CSF for Parkinson's and Lewy body disease", "review": "https://pubmed.ncbi.nlm.nih.gov/39620839/"},
+    {"gene": "UCHL1", "why": "Neuronal UCH-L1 in blood after brain injury and stroke", "review": "https://pubmed.ncbi.nlm.nih.gov/30276272/"},
+    {"gene": "S100B", "why": "Glial S100B in serum after brain injury", "review": "https://pubmed.ncbi.nlm.nih.gov/39419070/"},
+    {"gene": "NRGN", "why": "Neurogranin in CSF: synaptic marker in Alzheimer's disease", "review": "https://pubmed.ncbi.nlm.nih.gov/35286590/"},
+    {"gene": "CHI3L1", "why": "YKL-40 in CSF: glial inflammation marker", "review": "https://pubmed.ncbi.nlm.nih.gov/27068280/"},
+    {"gene": "TREM2", "why": "Soluble TREM2 in CSF: microglial activation", "review": "https://pubmed.ncbi.nlm.nih.gov/40247363/"},
+    {"gene": "SNAP25", "why": "SNAP-25 in CSF: synaptic degeneration", "review": "https://pubmed.ncbi.nlm.nih.gov/33803217/"}
+  ],
+  "controls": [
+    {"gene": "ALB", "why": "Albumin, liver, most abundant plasma protein"},
+    {"gene": "HBB", "why": "Haemoglobin beta, red blood cells"},
+    {"gene": "INS", "why": "Insulin, pancreatic beta cells"},
+    {"gene": "AMY2A", "why": "Pancreatic amylase"},
+    {"gene": "CKM", "why": "Muscle creatine kinase"},
+    {"gene": "FGA", "why": "Fibrinogen alpha, liver"},
+    {"gene": "APOA1", "why": "Apolipoprotein A-I, liver and intestine"},
+    {"gene": "HP", "why": "Haptoglobin, liver"},
+    {"gene": "PRSS1", "why": "Trypsin-1, pancreas"},
+    {"gene": "SERPINA1", "why": "Alpha-1 antitrypsin, liver"}
+  ]
+}
